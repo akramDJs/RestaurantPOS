@@ -1,0 +1,14 @@
+C:\Users\DZ Laptops\Desktop\RestaurantPOS\src\Restaurant.Data\bin\Debug\net8.0\Restaurant.Data.deps.json
+C:\Users\DZ Laptops\Desktop\RestaurantPOS\src\Restaurant.Data\bin\Debug\net8.0\Restaurant.Data.runtimeconfig.json
+C:\Users\DZ Laptops\Desktop\RestaurantPOS\src\Restaurant.Data\bin\Debug\net8.0\Restaurant.Data.dll
+C:\Users\DZ Laptops\Desktop\RestaurantPOS\src\Restaurant.Data\bin\Debug\net8.0\Restaurant.Data.pdb
+C:\Users\DZ Laptops\Desktop\RestaurantPOS\src\Restaurant.Data\obj\Debug\net8.0\Restaurant.Data.csproj.AssemblyReference.cache
+C:\Users\DZ Laptops\Desktop\RestaurantPOS\src\Restaurant.Data\obj\Debug\net8.0\Restaurant.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DZ Laptops\Desktop\RestaurantPOS\src\Restaurant.Data\obj\Debug\net8.0\Restaurant.Data.AssemblyInfoInputs.cache
+C:\Users\DZ Laptops\Desktop\RestaurantPOS\src\Restaurant.Data\obj\Debug\net8.0\Restaurant.Data.AssemblyInfo.cs
+C:\Users\DZ Laptops\Desktop\RestaurantPOS\src\Restaurant.Data\obj\Debug\net8.0\Restaurant.Data.csproj.CoreCompileInputs.cache
+C:\Users\DZ Laptops\Desktop\RestaurantPOS\src\Restaurant.Data\obj\Debug\net8.0\Restaurant.Data.dll
+C:\Users\DZ Laptops\Desktop\RestaurantPOS\src\Restaurant.Data\obj\Debug\net8.0\refint\Restaurant.Data.dll
+C:\Users\DZ Laptops\Desktop\RestaurantPOS\src\Restaurant.Data\obj\Debug\net8.0\Restaurant.Data.pdb
+C:\Users\DZ Laptops\Desktop\RestaurantPOS\src\Restaurant.Data\obj\Debug\net8.0\Restaurant.Data.genruntimeconfig.cache
+C:\Users\DZ Laptops\Desktop\RestaurantPOS\src\Restaurant.Data\obj\Debug\net8.0\ref\Restaurant.Data.dll
